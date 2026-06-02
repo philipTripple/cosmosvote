@@ -57,3 +57,4 @@ A: See [AUDIT.md](../AUDIT.md) for current audit status.
 
 **Q: What happens if the token contract is compromised?**
 A: A compromised token contract could return inflated balances. The admin must deploy a trustworthy token. This is a documented accepted risk.
+.
