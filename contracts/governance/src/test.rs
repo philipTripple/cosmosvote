@@ -564,3 +564,4 @@ fn test_get_proposals_by_state() {
     assert_eq!(cancelled.len(), 1);
     assert_eq!(cancelled.get(0).unwrap().id, 1);
 }
+.
